@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "pandemic:placebo_pills",
+    "count": 4
+  }
+}

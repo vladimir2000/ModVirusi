@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" WF", "W F", " WF"],
+  "key": {
+    "W": "pandemic:worm",
+    "F": "pandemic:muscle_fiber"
+  },
+  "result": { "id": "pandemic:worm_bow", "count": 1 }
+}

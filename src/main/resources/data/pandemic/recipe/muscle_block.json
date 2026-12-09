@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": ["FFF", "FFF", "FFF"],
+  "key": {
+    "F": "pandemic:muscle_fiber"
+  },
+  "result": { "id": "pandemic:muscle_block", "count": 1 }
+}

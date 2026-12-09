@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:golden_apple",
+    "minecraft:diamond",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "id": "pandemic:scp_500",
+    "count": 1
+  }
+}

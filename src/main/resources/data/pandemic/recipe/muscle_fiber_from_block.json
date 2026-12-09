@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["pandemic:muscle_block"],
+  "result": { "id": "pandemic:muscle_fiber", "count": 9 }
+}

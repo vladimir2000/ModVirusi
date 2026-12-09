@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:charcoal",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "pandemic:activated_charcoal",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:salmon", "minecraft:glass"],
+  "result": {"id": "pandemic:balyk", "count": 1}
+}

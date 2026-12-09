@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "pandemic:block/stomach_portal_ns"
+    },
+    "axis=z": {
+      "model": "pandemic:block/stomach_portal_ew"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "pandemic:stomach",
+  "generator": {
+    "type": "pandemic:stomach",
+    "settings": {
+      "biome": "pandemic:stomach",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "pandemic:meat_block",
+          "height": 126
+        },
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

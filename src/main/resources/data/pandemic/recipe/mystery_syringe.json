@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_nugget",
+    "minecraft:glass_pane",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "pandemic:mystery_syringe",
+    "count": 1
+  }
+}

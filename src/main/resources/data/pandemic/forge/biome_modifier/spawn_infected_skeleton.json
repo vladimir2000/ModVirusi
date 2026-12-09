@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": [
+    {
+      "type": "pandemic:infected_skeleton",
+      "count": { "type": "minecraft:uniform", "min_inclusive": 1, "max_inclusive": 2 },
+      "weight": 25
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "pandemic:gallstone",
+    "pandemic:bile",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "pandemic:antacid",
+    "count": 1
+  }
+}

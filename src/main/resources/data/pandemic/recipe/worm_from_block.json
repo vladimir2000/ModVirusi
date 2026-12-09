@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "pandemic:worm_block"
+  ],
+  "result": {
+    "id": "pandemic:worm",
+    "count": 9
+  }
+}

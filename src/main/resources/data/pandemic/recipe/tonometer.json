@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["LG", "LR", " I"],
+  "key": {"L": "minecraft:leather", "G": "minecraft:glass_pane", "R": "minecraft:redstone", "I": "minecraft:iron_ingot"},
+  "result": {"id": "pandemic:tonometer", "count": 1}
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:rotten_flesh",
+    "minecraft:spider_eye"
+  ],
+  "result": {
+    "id": "pandemic:disease_encyclopedia",
+    "count": 1
+  }
+}
